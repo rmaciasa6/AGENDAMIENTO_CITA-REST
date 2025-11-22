@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cita-002",
+    "cliente": "Reinaldo Macias",
+    "servicio": "AgendamientoMedico",
+    "especialidad": "Nutricion",
+    "fecha": "2025-11-21",
+    "hora": "09:00",
+    "estado": "pendiente",
+    "sede": "Centro Salud Sur"
+  },
+  {
+    "id": "cita-1763825241732",
+    "cliente": "Reinaldo Macias",
+    "servicio": "AgendamientoMedico",
+    "especialidad": "Cardiologia",
+    "fecha": "2025-11-22",
+    "hora": "09:00",
+    "estado": "pendiente",
+    "sede": "Centro Salud Sur"
+  },
+  {
+    "id": "cita-1763825988213",
+    "cliente": "Miguel Pena",
+    "servicio": "AgendamientoMedico",
+    "especialidad": "Radiologia",
+    "fecha": "2025-11-21",
+    "hora": "10:00",
+    "estado": "pendiente",
+    "sede": "Centro Salud Sur"
+  },
+  {
+    "id": "cita-1763826402841",
+    "cliente": "Arianna Macias",
+    "servicio": "AgendamientoMedico",
+    "especialidad": "Nutricion",
+    "fecha": "2025-11-21",
+    "hora": "10:00",
+    "estado": "pendiente",
+    "sede": "Centro Salud Sur"
+  },
+  {
+    "id": "cita-1763826999818",
+    "cliente": "Martha Coronel",
+    "servicio": "AgendamientoMedico",
+    "especialidad": "Nefrologia",
+    "fecha": "2025-12-10",
+    "hora": "09:30",
+    "estado": "confirmado",
+    "sede": "Centro Salud Valdivia"
+  }
+]
